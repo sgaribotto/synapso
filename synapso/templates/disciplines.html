@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Disciplines</h1>
+    <ul>
+        {% for discipline in disciplines %}
+            <li>{{ discipline.name }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

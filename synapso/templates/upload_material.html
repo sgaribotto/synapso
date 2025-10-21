@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Upload Material</h1>
+    <form action="/materials" method="post" enctype="multipart/form-data">
+        <label for="title">Title:</label><br>
+        <input type="text" id="title" name="title"><br>
+        <label for="discipline_id">Discipline ID:</label><br>
+        <input type="text" id="discipline_id" name="discipline_id"><br>
+        <label for="file">File:</label><br>
+        <input type="file" id="file" name="file"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+{% endblock %}
